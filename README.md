@@ -33,11 +33,13 @@ A model inference pass can contain several short GPU operations. During normal e
 | Operating system | Windows, WDDM driver model |
 
 ## Model Architecture
+## Model Architecture
 
+The benchmark uses a feed-forward MLP with four linear layers (three 512-unit hidden layers and one output layer), with ReLU after each hidden layer.
 
+![Model architecture and benchmark execution flow](graphs/architecture.png)
 
-![Uploading image.png…]()
-
+`B` is the batch size. The same input is run through normal CUDA and CUDA Graph replay, and the two are compared. The model has 793,098 parameters.
 
 The benchmark uses a feed-forward MLP with three hidden linear layers and ReLU activations.
 
