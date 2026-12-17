@@ -32,8 +32,11 @@ A model inference pass can contain several short GPU operations. During normal e
 | Python | 3.11.9 (64-bit) |
 | Operating system | Windows, WDDM driver model |
 
-## Model Architecture![Uploading image.png…]()
+## Model Architecture
 
+
+
+![Uploading image.png…]()
 
 
 The benchmark uses a feed-forward MLP with three hidden linear layers and ReLU activations.
