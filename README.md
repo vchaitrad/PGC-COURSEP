@@ -36,27 +36,7 @@ A model inference pass can contain several short GPU operations. During normal e
 
 ![Architecture](graphs/Architecture.png)
 
-The benchmark uses a feed-forward MLP with three hidden linear layers and ReLU activations.
 
-```text
-Input: 512 features
-       |
-Linear: 512 -> 512
-       |
-      ReLU
-       |
-Linear: 512 -> 512
-       |
-      ReLU
-       |
-Linear: 512 -> 512
-       |
-      ReLU
-       |
-Linear: 512 -> 10
-       |
-Output: 10 values
-```
 
 ## Benchmark Methodology
 
