@@ -33,8 +33,7 @@ A model inference pass can contain several short GPU operations. During normal e
 | Operating system | Windows, WDDM driver model |
 
 ## Model Architecture
-## Model Architecture
-![Architecture](graphs/architecture.png).
+![Architecture](graphs/architecture.png)
 
 The benchmark uses a feed-forward MLP with three hidden linear layers and ReLU activations.
 
